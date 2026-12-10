@@ -21,7 +21,7 @@ function redirectpage(dest) {
     window.location=dest;
 }
 
-const langcodes = new Array("de", "pl", "pt", "ru", "uk", "it", "fr", "el", "ca", "nl", "es", "bg", "tr", "sv");
+const langcodes = new Array("de", "pl", "pt", "ru", "uk", "it", "fr", "el", "ca", "nl", "es", "bg", "tr", "sv", "zh_CN");
 const path = window.location.pathname;
 var has_lang = false;
 langcodes.forEach(function(lang) {
@@ -38,7 +38,7 @@ if (!has_lang) {
     const current_lang = languageinfo.substr(0,2);
 
     for (i=0;i<langcodes.length;i++){
-      if (current_lang==langcodes[i]){
+      if (current_lang==langcodes[i].substr(0,2)){
         redirectpage(langcodes[i] + '/');
         break;
       }
@@ -80,6 +80,7 @@ if (!has_lang) {
 <link rel="alternate" hreflang="bg" href="https://opennumismat.github.io/bg/">
 <link rel="alternate" hreflang="tr" href="https://opennumismat.github.io/tr/">
 <link rel="alternate" hreflang="sv" href="https://opennumismat.github.io/sv/">
+<link rel="alternate" hreflang="zh" href="https://opennumismat.github.io/zh_CN/">
 </head>
 <body>
 
@@ -100,7 +101,8 @@ if (!has_lang) {
           <a class="title-link" href="/ru/">Русский</a> |
           <a class="title-link" href="/sv/">Svenska</a> |
           <a class="title-link" href="/tr/">Türkçe</a> |
-          <a class="title-link" href="/uk/">Українська</a></p>
+          <a class="title-link" href="/uk/">Українська</a> |
+          <a class="title-link" href="/zh_CN/">中文</a></p>
         <div class="title_box">
           <div class="title-social">
 <a href="https://github.com/OpenNumismat" target="blank_"><img src="/images/github.png"></a>
