@@ -60,72 +60,72 @@
 </div>
 <div class="inner-content">
 <h1>用户手册</h1>
-<a href="#sec1">1 Introduction</a><br><a href="#sec2">2 General view</a><br><a href="#sec3">3 Entering coins</a><br><a href="#sec4">4 View Coins</a><br><a href="#sec5">5 Managing a collection file</a><br><a href="#sec6">6 Reports</a><br><a href="#sec7">7 References</a><br><a href="#sec8">8 Settings</a><br><a href="#sec9">9 Image Editor</a><br><h2 id="sec1">1 Introduction</h2>
-<h3>1.1 Description</h3>
-<p>OpenNumismat is a handy and reliable application designed for numismatists and coin collectors, to create a numismatic collection.</p>
-<p>With OpenNumismat you will be able to create, organize, and manage your own catalogs of coins with detailed descriptions and photos for each item.</p>
-<p>OpenNumismat is distributed in full absolutely free. The source code is licensed under the GPL-3.0 and available at <a href="https://github.com/OpenNumismat/open-numismat" target="blank_">GitHub</a>.</p>
-<p>Official website is located at <a href="https://opennumismat.github.io" target="blank_">https://opennumismat.github.io</a>.</p>
-<h3>1.2 Features of the implementation</h3>
-<p>OpenNumismat is based on the PySide6 library with the SQLite database engine to store the data collection, which allowed to achieve lightness and responsiveness of the interface and cross-platform.</p>
-<p>A complete list of the used components and libraries is available <a href="https://raw.githubusercontent.com/OpenNumismat/open-numismat/master/requirements.txt" target="blank_">here</a>.</p>
-<p>Icons used in the interface, based on the <a href="http://led24.de/iconset/" target="blank_">LED Icon Set</a> v1.0, Soft Scraps Icons by <a href="https://deleket.deviantart.com/" target="blank_">deleket</a> and <a href="http://www.famfamfam.com" target="blank_">Flag icons</a>.</p>
-<p>Translation of the interface implemented by enthusiasts using the service <a href="https://www.transifex.com/projects/p/opennumismat/" target="blank_">Transifex</a>. Thank you for the help!</p>
-<h3>1.3 License</h3>
+<a href="#sec1">1 简介</a><br><a href="#sec2">2 总览</a><br><a href="#sec3">3 录入钱币</a><br><a href="#sec4">4 查看钱币</a><br><a href="#sec5">5 藏品库管理</a><br><a href="#sec6">6 报表</a><br><a href="#sec7">7 参考资料</a><br><a href="#sec8">8 设置</a><br><a href="#sec9">9 图像编辑器</a><br><h2 id="sec1">1 简介</h2>
+<h3>1.1 说明</h3>
+<p>OpenNumismat 是一款方便可靠的软件，面向钱币研究者与钱币收藏者，用于建立钱币藏品档案。</p>
+<p>借助 OpenNumismat，你可以创建、整理和管理个人钱币目录，为每一枚藏品录入详细描述并附上照片。</p>
+<p>OpenNumismat 完全免费分发。源代码采用 GPL-3.0 许可，可在 <a href="https://github.com/OpenNumismat/open-numismat" target="blank_">GitHub </a>获取。</p>
+<p>官方网站<a href="https://opennumismat.github.io" target="blank_">https://opennumismat.github.io</a>。</p>
+<h3>1.2 实现特性</h3>
+<p>OpenNumismat 基于 PySide6 库开发，采用 SQLite 数据库引擎存储藏品数据，因此界面轻便、响应迅速，并且支持跨平台运行。</p>
+<p>所用组件与库的完整列表可<a href="https://raw.githubusercontent.com/OpenNumismat/open-numismat/master/requirements.txt" target="blank_">在此</a>查看。</p>
+<p>界面图标基于<a href="http://led24.de/iconset/" target="blank_"> LED Icon Set</a> v1.0、<a href="https://deleket.deviantart.com/" target="blank_">deleket </a>的 Soft Scraps Icons 以及<a href="http://www.famfamfam.com" target="blank_">国旗图标</a>制作。</p>
+<p>界面翻译由爱好者借助<a href="https://www.transifex.com/projects/p/opennumismat/" target="blank_">Transifex</a>平台完成，感谢各位的贡献！</p>
+<h3>1.3 许可协议</h3>
 <p>OpenNumismat 是自由软件：你可以依据自由软件基金会发布的 GNU 通用公共许可证（GPL） 第 3 版，或（由你选择）任何后续版本的条款，对其进行再分发和 / 或修改。</p>
 <p>OpenNumismat 的分发初衷是希望它能发挥作用，但不提供任何担保；甚至不包含适销性以及适合特定用途的默示保证。详情请参阅 GNU 通用公共许可证。</p>
-<p>You should have received a copy of the GNU General Public License along with OpenNumismat. If not, see <a href="https://www.gnu.org/licenses/" target="blank_">https://www.gnu.org/licenses/</a>.</p>
-<h2 id="sec2">2 General view</h2>
-<p>When you first start the application, the main window opens with a demo collection:</p>
+<p>你应当已随 OpenNumismat 收到一份 GNU 通用公共许可证副本。如未收到，请参阅：<a href="https://www.gnu.org/licenses/" target="blank_">https://www.gnu.org/licenses/</a>。</p>
+<h2 id="sec2">2 主界面概览</h2>
+<p>首次启动程序时，主窗口会加载一个演示藏品库：</p>
 <p><img src="/images/manual/main1234.png"></p>
-<p><a href="screenshots.html">More screenshots</a></p>
-<p>The main window consists of the following main elements:</p>
+<p><a href="screenshots.html">更多截图</a></p>
+<p>主窗口包含以下主要组件：</p>
 <ol>
-<li>Table of coins</li>
-<li>Image panel</li>
-<li>Info panel</li>
-<li>Tree</li>
-<li>Tags</li>
+<li>钱币列表</li>
+<li>图片面板</li>
+<li>信息面板</li>
+<li>树</li>
+<li>标签</li>
 </ol>
-<p>When you click on any coin in the Table of coins, detailed information is displayed: in the Image panel - coin photographs, the Tree unfolds to the element describing the coin, the Info panel displays all the entered coin data.</p>
-<p>You can create a new empty collection or edit a demo by entering new data.</p>
-<h3>2.1 Table of coins view</h3>
-<p>You can change the view of Table of coins by menu <samp>View</samp> &rarr; <samp>Change</samp> view</p>
+<p>在钱币列表中点击任意一枚钱币，就会展示详细信息：图片面板显示钱币照片，树形列表自动展开至该钱币条目，信息面板展示录入的全部钱币资料。</p>
+<p>您可以新建空白藏品库，或是录入新资料来编辑演示库。</p>
+<h3>2.1 钱币列表视图</h3>
+<p>可通过菜单<samp>视图</samp> &rarr;  <samp>切换</samp>视图 更改钱币列表的显示方式</p>
 <p><img src="/images/iconCard.png"></p>
 <p><img src="/images/iconView.png"></p>
 
-<h3>2.2 Details panel</h3>
-<p>You can switch Info panel to Statistics or Map by menu <samp>View</samp> &rarr; <samp>Details</samp></p>
+<h3>2.2 详情面板</h3>
+<p>可通过菜单<samp>视图</samp> &rarr;  <samp>详情</samp> 将信息面板切换为统计面板或地图面板</p>
 <p><img src="/images/screenStatistics4.png"></p>
 <p><img src="/images/screenMap1.png"></p>
 
-<h2 id="sec3">3 Entering coins</h2>
-<h3 id="sec3_1">3.1 Adding a coin</h3>
-<p>Manage your collection by adding entries about every bought, sold or wished coin.</p>
-<p>To add a new coin, select the <samp>Record</samp> &rarr; <samp>Add</samp> menu or press the <kbd>Ins</kbd> key. After that, the Edit dialog opens:</p>
+<h2 id="sec3">3 录入钱币</h2>
+<h3 id="sec3_1">3.1 添加钱币</h3>
+<p>可录入每一枚购入、售出或意向收藏的钱币，以此管理藏品。</p>
+<p>添加新钱币，可选择菜单<samp>记录</samp>&rarr; <samp> 添加</samp>，或按下 <kbd>Ins</kbd> 键，随后将打开编辑对话框：</p>
 <p><img src="/images/manual/new.png" alt="Add new coin dialog"></p>
-<p>The Edit dialog contains 7 tabs with the following fields:</p>
+<p>编辑对话框包含 7 个标签页，各标签页字段如下：</p>
 <ul>
-<li>Overall - Main details:<ul>
-<li>Category - type of collectable item;</li>
-<li>Name - a descriptive name of the coin (can be automatically created from the remaining fields by clicking the "Generate" button);</li>
-<li>Region;</li>
-<li>Country;</li>
-<li>Period - period in the history of the country or coinage period;</li>
-<li>Emitent;</li>
-<li>Ruler;</li>
-<li>Value <a href="#footnote-denomination"><sup>*</sup></a>;</li>
-<li>Unit <a href="#footnote-denomination"><sup>*</sup></a>;</li>
-<li>Year - gregorian year;</li>
-<li>Year on coin;</li>
-<li>Mint;</li>
-<li>Mint mark - a sign of the mint;</li>
-<li>Type;</li>
-<li>Series - a series of commemorative coins;</li>
-<li>Subject - an event or object to which a commemorative coin is dedicated.</li>
+<li>概况 - 主要信息：<ul>
+<li>类别 - 藏品类型；</li>
+<li>名称 - 钱币描述名称（点击 “生成” 按钮，可依据其余字段自动生成）；</li>
+<li>区域；</li>
+<li>国家；</li>
+<li>时代 - 国家历史时期或铸币时期；</li>
+<li>发行机构；</li>
+<li>标尺；</li>
+<li>面值<a href="#footnote-denomination"><sup>*</sup></a>；</li>
+<li>单位<a href="#footnote-denomination"><sup>*</sup></a>；</li>
+<li>年份 - 公历年；</li>
+<li>币面年份；</li>
+<li>造币厂；</li>
+<li>厂标 - 造币厂标识；</li>
+<li>类型；</li>
+<li>系列 - 纪念币系列；</li>
+<li>主题 - 纪念币所纪念的事件或事物。</li>
 </ul>
 </li>
-<li>Overall - State (state of coin from the collection):<ul>
+<li>综合 - 品相（藏品的保存状态）：<ul>
 <li>Status - the main characteristic that determines the presence of a coin in the collection. The coin status affects the availability and content of the Market tab. Available values (can be renamed from Settings):
        <br><img src="/open-numismat-app/img/demo.png"> Demo - an existing item that is not present and is not needed in the collection;
        <br><img src="/open-numismat-app/img/bidding.png"> Bidding - an item that is currently being bid on;
@@ -138,44 +138,44 @@
        <br><img src="/open-numismat-app/img/sale.png"> Sale - an item that has been put up for sale;
        <br><img src="/open-numismat-app/img/missing.png"> Missing - an item that is missing from the collection (stolen or lost);
        <br><img src="/open-numismat-app/img/pass.png"> Pass - object that is under watched in auction or store.</li>
-<li>Grade - the degree of coin wear;</li>
-<li>Quantity - the number of duplicates or coins in the roll;</li>
-<li>Format - destribution format (single coin, set or roll);</li>
-<li>Condition;</li>
-<li>Seat - a seat of the coin in the storage;</li>
-<li>Storage - a description of the physical location of the coin;</li>
-<li>Barcode;</li>
-<li>Grader;</li>
+<li>等级 - 钱币磨损程度；</li>
+<li>数量 - 同版重复币数量或卷币枚数；</li>
+<li>版式 - 发行形式（单枚、套币或卷币）；</li>
+<li>品相；</li>
+<li>存放位置 - 钱币在收纳处的位置；</li>
+<li>存放处 - 钱币实物存放位置说明；</li>
+<li>条形码；</li>
+<li>评级机构；</li>
 <li>Defect - a description of the mint-made error;</li>
-<li>Features.</li>
+<li>特征.</li>
 </ul>
 </li>
 <li>Market - Buy:<ul>
-<li>Date;</li>
-<li>Price;</li>
+<li>日期；</li>
+<li>价格；</li>
 <li>Paid - final price including commission;</li>
 <li>Commission - additional costs associated with the acquisition of a coin (auction fee and/or shipping cost). It is allowed to enter the commission amount, as well as the percentage of the price (for example, 10%). The field is available only in the coin editing window;</li>
-<li>Seller;</li>
-<li>Place;</li>
+<li>销售方；</li>
+<li>造币地；</li>
 <li>Invoice - link to the purchase invoice document on disk or URL;</li>
-<li>Info.</li>
+<li>信息.</li>
 </ul>
 </li>
 <li>Market - Sale:<ul>
-<li>Date;</li>
-<li>Price;</li>
+<li>日期；</li>
+<li>价格；</li>
 <li>Bailed - the total received amount after commission;</li>
 <li>Commission - additional costs associated with the acquisition of a coin (auction fee and/or shipping cost). It is allowed to enter the commission amount, as well as the percentage of the price (for example, 10%). The field is available only in the coin editing window;</li>
-<li>Buyer;</li>
-<li>Place;</li>
+<li>购买方；</li>
+<li>造币地；</li>
 <li>Invoice - link to the sales invoice document on disk or URL;</li>
-<li>Info.</li>
+<li>信息.</li>
 </ul>
 </li>
 <li>地图<ul>
-<li>Address;</li>
-<li>Latitude;</li>
-<li>Longitude;</li>
+<li>地址；</li>
+<li>维度；</li>
+<li>经度；</li>
 </ul>
 </li>
 <li>Technical data - Parameters (physical parameters of the coin):<ul>
@@ -412,22 +412,22 @@ The reports are generated in UTF-8 encoding and, accordingly, the templates shou
 <h3 id="sec8_1">8.1 Main</h3>
 <p><img src="/images/settingsMain.png" alt="Settings dialog Main section screenshot"></p>
 
-<h4>Backup folder</h4>
+<h4>备份文件夹</h4>
 <p>The folder where backups will be saved. See <a href="#sec5_2">5.2</a>.</p>
 <h4>Make autobackup after record changes</h4>
 <p>You can enable autobackup. This feature will make backups upon closing the collection after changing specified count of records.</p>
-<h4>Send error info to author</h4>
+<h4>向开发者发送错误信息</h4>
 <p>Enabling this flag allows internal error information to be sent to the author's website. This helps improve OpenNumismat. To better understand and quickly fix the error, please include a description of when the error occurs.</p>
-<h4>Acceleration of storage</h4>
+<h4>存储加速</h4>
 <p>The SQLite database engine have a multiple settings that affect the speed and reliability:</p>
 <ul>
 <li>Reliable - all changes will be guaranteed to be saved;</li>
 <li>Fast - changes can be lost when power is turned off during operation (recommended for most cases);</li>
 <li>Extra fast (dangerous) - recommended when you perform a large number of changes, provided that you perform a backup.</li>
 </ul>
-<h4>Use webcam</h4>
+<h4>使用摄像头</h4>
 <p>Allows the use of a webcam for scanning barcodes or capturing images in the Image Editor.</p>
-<h4>Verify SSL certificate</h4>
+<h4>验证 SSL 证书</h4>
 <p>Enables SSL certificate verification for all network requests.</p>
 <p>Note: Turning this on improves security, but it may cause connection errors and block requests if their certificates are configured incorrectly.</p>
 <h4>Show counters in Tree and Statistics</h4>
@@ -444,14 +444,14 @@ Collection specific settings (stored for each collection file):
 <p>Setting <samp>Max image side len</samp> to 0 will preserve the original size.</p>
 <p>Setting <samp>Image quality</samp> to 100% will use lossless compression.</p>
 <p>Decreasing <samp>Max image side len</samp> or <samp>Image quality</samp> allows to recalculate all images in collection to reduce collection file size (see <a href="#sec5_3">5.3</a>).</p>
-<h4>Preview image height</h4>
+<h4>预览图高度</h4>
 <p><img src="/images/manual/main_height.png"></p>
 
-<h4>Images at bottom</h4>
+<h4>图片置于底部</h4>
 <p>Swaps the Image and Info panels.</p>
 <p><img src="/images/manual/main_bottom.png"></p>
 
-<h4>Free format numeric fields</h4>
+<h4>自由格式数字字段</h4>
 <p>For entering values in the expanded format (question mark in the Year field, fractions in the Nominal field, range in the Weight field, etc.).</p>
 <h4>Sort Tree by references</h4>
 <p>When this setting is enabled, items in the Tree will be sorted according to their position in the reference (see <a href="#sec7">7</a>). When two fields are combined in the Tree, sorting is performed first by the right-hand field.</p>
